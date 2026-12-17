@@ -23,7 +23,7 @@ Test set, fine tuned Twitter RoBERTa: **accuracy 0.839, macro F1 0.822**.
 - `lab5_stock_sentiment.ipynb`: the full notebook with outputs (data, baseline, zero shot, fine tuning, test, error analysis, export).
 - `build_nb.py`: the script I used to write the notebook cells.
 - Model files are in the [v1.0 release](../../releases/tag/v1.0):
-  - `sentiment_model_roberta_fp16.zip`: best model (fine tuned Twitter RoBERTa, float16, 249 MB)
+  - `sentiment_model_roberta_fp16.zip.part_00` to `part_10`: best model (fine tuned Twitter RoBERTa, float16, 249 MB). My upload kept timing out, so it is split into 11 parts. Join them with `cat sentiment_model_roberta_fp16.zip.part_* > sentiment_model_roberta_fp16.zip` and unzip.
   - `sentiment_model_tiny_fp16.zip`: BERT-tiny (8.8 MB)
   - `tfidf_logreg_baseline.joblib`: baseline (1.1 MB)
 
