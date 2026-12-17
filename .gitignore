@@ -1,0 +1,10 @@
+.venv/
+hf/
+runs/
+export/
+data_raw/
+__pycache__/
+.ipynb_checkpoints/
+*.zip
+smoke.ipynb
+run1.ipynb
